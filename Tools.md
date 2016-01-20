@@ -6,7 +6,7 @@ You only need to install npm. We will install the other packages in the project 
 * [bootstrap](http://getbootstrap.com/), or for [custom styles](http://getbootstrap.com/customize/)
 * [AngularJS](https://angularjs.org/)
 
-# OSx (Mac)
+# OSX (Mac)
 * [Homebrew](http://brew.sh/)
 * [Sublime Text 2](http://www.sublimetext.com/2)
 * Terminal (already installed)
