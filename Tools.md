@@ -15,4 +15,4 @@ From the terminal, you can install npm with `brew install node`.
 
 # Windows
 * [Sublime Text 2](http://www.sublimetext.com/2) - text editor
-* Command prompt
+* Command prompt (already installed
