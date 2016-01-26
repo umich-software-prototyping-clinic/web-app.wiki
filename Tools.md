@@ -1,4 +1,5 @@
 ## This is a list of tools that will get you started with local development.
+### You can install all of the tools by clicking the links and following the instructions on the page
 # General 
 You only need to install npm. We will install the other packages in the project directory.
 * [npm](https://www.npmjs.com/) - node package manager for installing software
