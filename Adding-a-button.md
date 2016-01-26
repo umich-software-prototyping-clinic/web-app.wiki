@@ -1,22 +1,20 @@
 We want to add a button that prints "Hello World" when clicked. This button goes inside the "Print text" tab.
 To add the button and the text, we want to change the index.html file. 
 Find these lines.
-
-`<div id="print" class="tab-pane fade" ng-controller="print">`
-    
-`//Code goes here`
-
-`</div> `
+```
+<div id="print" class="tab-pane fade" ng-controller="print">
+//Code goes here
+</div>
+```
 
 Then to add the button and the text we want to display insert this code in place of the comment.
-
-`<p>
+```
+<p>
    {{printedText}}
-</p>`
-
-`<button type="button" class="btn btn-primary btn-lg " ng-click="print()">Print text</button>`
-
-
+</p>
+<button type="button" class="btn btn-primary btn-lg " ng-click="print()">Print text</button>
+```
+```
  .controller('print', ['$scope', function($scope){
    $scope.show_content = false;
    $scope.printedText = "";
@@ -29,3 +27,4 @@ Then to add the button and the text we want to display insert this code in place
        $scope.printedText = "";
    }
  }])
+```
