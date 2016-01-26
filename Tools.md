@@ -1,7 +1,7 @@
 ## This is a list of tools that will get you started with local development.
 ### You can install all of the tools by clicking the links and following the instructions on the page
 # General 
-You only need to install npm. We will install the other packages in the project directory.
+You need to install npm and httpster. We will install the other packages by sourcing them from CDNs.
 * [npm](https://www.npmjs.com/) - node package manager for installing software
 * [httpster](https://simbco.github.io/httpster/) - simple server for hosting locally
 * [bootstrap](http://getbootstrap.com/), or for [custom styles](http://getbootstrap.com/customize/) - This is already included in index.html
