@@ -1,3 +1,5 @@
+![](http://i.imgur.com/FNopJUB.png)
+
 We want to add a button that prints "Hello World" when clicked. This button goes inside the "Print text" tab.
 To add the button and the text, we want to change the index.html file. 
 Find these lines.
