@@ -5,7 +5,7 @@
 Open the terminal and change to your project directory. Then, use `git clone git@github.com:umich-software-prototyping-clinic/web-app.git` to clone the directory.
 4. **Start the app**
 Run `httpster`, and go to [localhost:3333](localhost:3333) in your favorite web browser. 
-5. **Look at the browser's developer tools. **
+5. **Look at the browser's developer tools.**
 All browser's should have a set of developer tools to help you see what the page is doing. Dig around through them and see what they do.
 5. **Open the project in Sublime**
 You can open the entire project folder to switch files more easily
