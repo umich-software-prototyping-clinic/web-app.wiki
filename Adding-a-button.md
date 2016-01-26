@@ -14,6 +14,10 @@ Then to add the button and the text we want to display insert this code in place
 </p>
 <button type="button" class="btn btn-primary btn-lg " ng-click="print()">Print text</button>
 ```
+The double curly brackets {{}} signify that printedText is an expression. We will change this value in the script file when the button is pressed. 
+Adding ng-click="print()" in the button means that when the button is clicked, it will call the print function which is in also in our script file.
+
+In our script file, insert this code outside of any controller. 
 ```
  .controller('print', ['$scope', function($scope){
    $scope.show_content = false;
@@ -28,3 +32,4 @@ Then to add the button and the text we want to display insert this code in place
    }
  }])
 ```
+By default our show_content bool is false and printedText is set to an empty string. When the button is clicked it will call the print function and toggle the value of show_content. If show_content is toggled to true, then it will change the value of printedText to "Hello World", else it is set to an empty string again. This printedText expression is then updated in our html and it will show up accordingly.
