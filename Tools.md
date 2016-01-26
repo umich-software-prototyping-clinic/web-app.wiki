@@ -1,15 +1,17 @@
 ## This is a list of tools that will get you started with local development.
 # General 
 You only need to install npm. We will install the other packages in the project directory.
-* [npm](https://www.npmjs.com/) 
-* [httpster](https://simbco.github.io/httpster/)
-* [bootstrap](http://getbootstrap.com/), or for [custom styles](http://getbootstrap.com/customize/)
-* [AngularJS](https://angularjs.org/)
+* [npm](https://www.npmjs.com/) - node package manager for installing software
+* [httpster](https://simbco.github.io/httpster/) - simple server for hosting locally
+* [bootstrap](http://getbootstrap.com/), or for [custom styles](http://getbootstrap.com/customize/) - This is already included in index.html
+* [AngularJS](https://angularjs.org/) - This is already included in index.html
 
 # OSX (Mac)
-* [Homebrew](http://brew.sh/)
-* [Sublime Text 2](http://www.sublimetext.com/2)
+* [Homebrew](http://brew.sh/) - package manager for installing software
+* [Sublime Text 2](http://www.sublimetext.com/2) - text editor
 * Terminal (already installed)
 From the terminal, you can install npm with `brew install node`. 
 
 # Windows
+* [Sublime Text 2](http://www.sublimetext.com/2) - text editor
+* Command prompt
