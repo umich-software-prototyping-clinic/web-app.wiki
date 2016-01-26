@@ -1,4 +1,4 @@
-# This is a list of tutorials that we found helpful
+# We found these tutorials helpful
 ###As general advice, it is a very worth while investment to learn first before jumping into the code. 
 
 You can get through many of these in a weekend, and then you will be able to search for specific features, errors, and anything else.
