@@ -1,5 +1,6 @@
 ## This is the guide to setup this project in your local environment
-1. I**nstall all of the tools from [here](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Tools)**
+0. **If you need to, read the [beginner guide]**(https://github.com/umich-software-prototyping-clinic/web-app/wiki/Beginner-Guide)
+1. **Install all of the tools from [here](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Tools)**
 2. **Create a project folder (also called a directory)** You can do this your computer's file browser or try with the command line.This will be where we store all of the project files
 3. **Clone this repository to your local directory.**
 Open the terminal and change to your project directory. Then, use `git clone git@github.com:umich-software-prototyping-clinic/web-app.git` to clone the directory.
