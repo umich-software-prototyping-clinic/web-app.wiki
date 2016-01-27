@@ -10,6 +10,7 @@ Find these lines.
 //Code goes here
 </div>
 ```
+The above sets up a tab and links it to the print controller in the script.
 
 Then to add the button and the text, insert this code in place of the comment.
 ```
