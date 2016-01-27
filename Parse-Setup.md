@@ -18,6 +18,6 @@ You need your own parse account to use the template app. Accounts are free, but 
 ![](http://i.imgur.com/1zypkvT.png)
 **Copy down the Application ID and JavaScript Key. Don't publish these because they identify your program to Parse.**
 ![](http://i.imgur.com/iERl043.png)
-## We will add the keys to the project later. Now you can go to step 3 on the [setup guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Home)
+**We will add the keys to the project later. Now you can go to step 3 on the [setup guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Home)**
 
 
