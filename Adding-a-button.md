@@ -1,4 +1,4 @@
-We want to add a button that prints "Hello World" when clicked. 
+This page will teach you how to add a button that prints "Hello World" when clicked. 
 
 ![](http://i.imgur.com/FNopJUB.png)
 
@@ -11,14 +11,14 @@ Find these lines.
 </div>
 ```
 
-Then to add the button and the text we want to display insert this code in place of the comment.
+Then to add the button and the text, insert this code in place of the comment.
 ```
 <p>
    {{printedText}}
 </p>
 <button type="button" class="btn btn-primary btn-lg " ng-click="print()">Print text</button>
 ```
-The double curly brackets {{}} signify that printedText is an expression. We will change this value in the script file when the button is pressed. 
+The double curly brackets {{}} signify that printedText is an expression. We can change this value in the script file when the button is pressed. 
 Adding ng-click="print()" in the button means that when the button is clicked, it will call the print function which is in also in our script file.
 
 In our script file, insert this code outside of any controller. 
