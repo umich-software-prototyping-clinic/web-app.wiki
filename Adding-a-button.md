@@ -1,5 +1,7 @@
 This page will teach you how to add a button that prints "Hello World" when clicked. 
 
+Before adding this button, please familiarize yourself with concepts like model-view-controller that you can learn about in the beginner's page.
+
 ![](http://i.imgur.com/FNopJUB.png)
 
 This button goes inside the "Print text" tab.
