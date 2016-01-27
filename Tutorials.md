@@ -1,5 +1,5 @@
 # We found these tutorials helpful
-###As general advice, it is a very worth while investment to learn first before jumping into the code. 
+###As general advice, it is a good investment to learn first before jumping into the code. 
 
 ## Tutorials
 You can get through each of these in a few hours, and then you will be able to search for specific features, errors, and anything else.
