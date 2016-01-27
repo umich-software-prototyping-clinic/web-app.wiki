@@ -37,4 +37,4 @@ In our script file, insert this code outside of any controller.
    }
  }])
 ```
-By default our show_content bool is false and printedText is set to an empty string. When the button is clicked it will call the print function and toggle the value of show_content. If show_content is toggled to true, then it will change the value of printedText to "Hello World", else it is set to an empty string again. This printedText expression is then updated in our html and it will show up accordingly.
+By default our show_content bool is false and printedText is set to an empty string. When the button is clicked it will call the print function and toggle the value of show_content. If show_content is toggled to true, then it will change the value of printedText to "Hello World", else it is set to an empty string again. The $scope glues expressions between the controller and the view, so this printedText expression is updated in our html will show up accordingly.
