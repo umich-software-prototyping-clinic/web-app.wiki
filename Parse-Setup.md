@@ -4,19 +4,19 @@ You need your own parse account to use the template app. Accounts are free, but 
 1. Go to [parse.com](https://www.parse.com) and click the 'start now for free' button
 2. Signup and enter an app name. You can change the app name later if you need to.
 3. Add a user
-## In the Core tab, add a User class.
+**In the Core tab, add a User class.**
 ![](http://i.imgur.com/zi3u66y.png)
 ![](http://i.imgur.com/n0hLMDn.png)
 ![](http://i.imgur.com/y1ZtNEp.png)
-## Add a firstname column
+**Add a firstname column**
 ![](http://i.imgur.com/EOi16GO.png)
 ![](http://i.imgur.com/KMQaVwT.png)
-## Add a lastname column
+**Add a lastname column**
 ![](http://i.imgur.com/fQGcXhA.png)
 3. Get your keys
-## Go to the settings tab. Then go to the keys page.
+**Go to the settings tab. Then go to the keys page.**
 ![](http://i.imgur.com/1zypkvT.png)
-## Copy down the Application ID and JavaScript Key. Don't publish these because they identify your program to Parse.
+**Copy down the Application ID and JavaScript Key. Don't publish these because they identify your program to Parse.**
 ![](http://i.imgur.com/iERl043.png)
 ## We will add the keys to the project later. Now you can go to step 3 on the [setup guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Home)
 
