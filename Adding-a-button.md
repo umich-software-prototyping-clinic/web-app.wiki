@@ -1,6 +1,6 @@
 This page will teach you how to add a button that prints "Hello World" when clicked. 
 
-Before adding this button, please familiarize yourself with concepts like model-view-controller. You can learn about these in the [Beginner's Guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Beginner-Guide)
+Before adding this button, please familiarize yourself with concepts like model-view-controller. You can learn about these in the [Introduction](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Introduction-to-Web-App-Development)
 
 ![](http://i.imgur.com/FNopJUB.png)
 
