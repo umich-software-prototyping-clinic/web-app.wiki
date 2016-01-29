@@ -27,7 +27,7 @@ Then to add the button and the text, replace the line that says 'code goes here'
 <p>
    {{printedText}}
 </p>
-<button type="button" class="btn btn-primary btn-lg " ng-click="print()">Print</button>
+<button type="button" class="btn btn-primary btn-lg " ng-click="print()">Press to Print</button>
 ```
 The double curly brackets {{}} signify that printedText is an expression. We can change this value in the script file when the button is pressed. 
 Adding ng-click="print()" means that when the button is clicked, it will call the print function which is in also in our script file.
@@ -39,7 +39,7 @@ We have our button added now, so try saving index.html and opening it in a brows
 # Changing script.js
 
 Clicking on the button right now doesn't do anything, so we have to change the script.js file and add a controller.
-In our script.js file, insert this code where a comment says "code to print text". Don't worry too much about what this code means, but if you are curious, a brief explanation is below.
+In our script.js file, insert this code where a comment says "code to print text". 
 ```
 .controller('print', ['$scope', function($scope){
   $scope.show_content = false; //this boolean tells us whether we should be displaying text
@@ -54,10 +54,42 @@ In our script.js file, insert this code where a comment says "code to print text
   }
 }])
 ```
+
+Don't worry too much about what this code means right now, but if you are curious, a brief explanation is below.
 **Optional explanation of code:**
 By default our show_content bool is false and printedText is set to an empty string. When the "Print" button is clicked it will call the print function and toggle the value of show_content. If show_content is toggled to true, then it will change the value of printedText to "Hello World", else it is set to an empty string again. The $scope glues expressions between the controller and the view, so this printedText expression is updated in our html will show up accordingly.
 
 Once you have saved these two files, try opening index.html in your browser! Open the "Print text" tab and test the Print button by clicking on it. "Hello World" should appear. Clicking on it again should remove the "Hello World".
 
+# Try it yourself
+### index.html
+Now we can try changing the button type and size in the index.html file.
 
+Find this line that we pasted in
+```
+<button type="button" class="btn btn-primary btn-lg " ng-click="print()">Press to Print</button>
+```
 
+We can change the color/type of button by replacing "btn-primary" with the following:
+1. btn-secondary
+2. btn-success
+3. btn-info
+4. btn-warning
+5. btn-danger
+
+Furthermore, we can shrink the size of the button by replacing "btn-lg" with "btn-sm"
+
+### script.js
+We can change the text that is outputted by the print button to anything we want.
+
+Find this line that we pasted in
+```
+$scope.printedText = "Hello World";
+```
+
+Now replace what is between the quotes with any message that you'd like! Make sure you keep the quotes around your message though!
+
+For example, we can try
+```
+$scope.printedText = "Goodbye cruel world";
+```
