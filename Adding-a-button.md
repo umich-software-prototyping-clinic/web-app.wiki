@@ -71,10 +71,15 @@ Find this line that we pasted in
 ```
 
 We can change the color/type of button by replacing "btn-primary" with the following:
+
 1. btn-secondary
+
 2. btn-success
+
 3. btn-info
+
 4. btn-warning
+
 5. btn-danger
 
 Furthermore, we can shrink the size of the button by replacing "btn-lg" with "btn-sm"
