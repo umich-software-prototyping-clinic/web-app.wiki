@@ -31,6 +31,7 @@ The double curly brackets {{}} signify that printedText is an expression. We can
 Adding ng-click="print()" means that when the button is clicked, it will call the print function which is in also in our script file.
 
 We have our button added now, so try saving index.html and opening it in a browser. Go to the "Print Text" tab. It should look like this:
+
 ![](http://i.imgur.com/5TJgfVz.png)
 
 Clicking on the button right now doesn't do anything, so we have to change the script.js file and add a controller.
