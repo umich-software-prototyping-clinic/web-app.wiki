@@ -8,7 +8,7 @@ Start by following these steps:
 2. **Install all of the tools from [the tools list](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Tools)**
 3. **Create a project folder** Create a new folder and name it after the project
 4. **Clone this project to your computer.**
-Follow the [GitHub instructions](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Github-app-instructions) to copy the project files.
+Follow the [GitHub instructions](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Github-instructions) to copy the project files.
 5. **Add the parse keys to the app**
 Follow the [parse keys guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Parse-Keys-Guide) to configure the app to work with your parse account.
 6. **Start the app**
