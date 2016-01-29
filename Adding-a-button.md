@@ -70,7 +70,7 @@ Find this line that we pasted in
 <button type="button" class="btn btn-primary btn-lg " ng-click="print()">Press to Print</button>
 ```
 
-We can change the color/type of button by replacing "btn-primary" with the following:
+We can change the color/type of button by replacing "btn-primary" with any of the following:
 
 1. btn-secondary
 
@@ -82,7 +82,9 @@ We can change the color/type of button by replacing "btn-primary" with the follo
 
 5. btn-danger
 
-Furthermore, we can shrink the size of the button by replacing "btn-lg" with "btn-sm"
+Each of these is a different color button. 
+
+Furthermore, we can make the button small by replacing "btn-lg" with "btn-sm"
 
 ### script.js
 We can change the text that is outputted by the print button to anything we want.
