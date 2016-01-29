@@ -6,10 +6,10 @@ When you clone the repository and open index.html in your browser, the "Print Te
 ![](http://i.imgur.com/RdFLiUT.png)
 
 After we add the Print text button to the tab, it should look like this.
-![](http://i.imgur.com/PxUPqnS.png)
+![](http://i.imgur.com/5TJgfVz.png)
 
 And when you press the Print text button, it should output "Hello World"
-![](http://i.imgur.com/M11vpP2.png)
+![](http://i.imgur.com/F5ng5k6.png)
 
 To add the button and the text, we want to change the index.html file. 
 Find these lines in index.html.
@@ -30,7 +30,9 @@ Then to add the button and the text, replace the line that says 'code goes here'
 The double curly brackets {{}} signify that printedText is an expression. We can change this value in the script file when the button is pressed. 
 Adding ng-click="print()" means that when the button is clicked, it will call the print function which is in also in our script file.
 
-In our script.js file, insert this code outside of any controller. Don't worry too much about what this code means, but if you are curious, a brief explanation is below.
+We have our button added now, so try saving index.html and opening it in a browser. Go to the "Print Text" tab. Clicking on the button right now doesn't do anything, so we have to change the script.js file and add a controller.
+
+In our script.js file, insert this code where a comment says "code to print text". Don't worry too much about what this code means, but if you are curious, a brief explanation is below.
 ```
 .controller('print', ['$scope', function($scope){
   $scope.show_content = false; //this boolean tells us whether we should be displaying text
@@ -45,9 +47,10 @@ In our script.js file, insert this code outside of any controller. Don't worry t
   }
 }])
 ```
-Explanation of code:
+Optional explanation of code:
 By default our show_content bool is false and printedText is set to an empty string. When the "Print" button is clicked it will call the print function and toggle the value of show_content. If show_content is toggled to true, then it will change the value of printedText to "Hello World", else it is set to an empty string again. The $scope glues expressions between the controller and the view, so this printedText expression is updated in our html will show up accordingly.
 
 Once you have saved these two files, try opening index.html in your browser! Open the "Print text" tab and test the Print button by clicking on it. "Hello World" should appear. Clicking on it again should remove the "Hello World".
+
 
 
