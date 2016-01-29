@@ -11,6 +11,8 @@ After changing index.html, it should look like this.
 After changing script.js, it should output "Hello World" when you press the button.
 ![](http://i.imgur.com/F5ng5k6.png)
 
+# Changing index.html
+
 First, to add the button and the text, we need to change the index.html file. 
 Find these lines in index.html.
 ```
@@ -33,6 +35,8 @@ Adding ng-click="print()" means that when the button is clicked, it will call th
 We have our button added now, so try saving index.html and opening it in a browser. Go to the "Print Text" tab. It should look like this:
 
 ![](http://i.imgur.com/5TJgfVz.png)
+
+# Changing script.js
 
 Clicking on the button right now doesn't do anything, so we have to change the script.js file and add a controller.
 In our script.js file, insert this code where a comment says "code to print text". Don't worry too much about what this code means, but if you are curious, a brief explanation is below.
