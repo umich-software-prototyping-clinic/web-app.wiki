@@ -25,10 +25,10 @@ Then to add the button and the text, replace the line that says 'code goes here'
 <p>
    {{printedText}}
 </p>
-<button type="button" class="btn btn-primary btn-lg " ng-click="print()">Print text</button>
+<button type="button" class="btn btn-primary btn-lg " ng-click="print()">Print</button>
 ```
 The double curly brackets {{}} signify that printedText is an expression. We can change this value in the script file when the button is pressed. 
-Adding ng-click="print()" in the button means that when the button is clicked, it will call the print function which is in also in our script file.
+Adding ng-click="print()" means that when the button is clicked, it will call the print function which is in also in our script file.
 
 In our script.js file, insert this code outside of any controller. Don't worry too much about what this code means, but if you are curious, a brief explanation is below.
 ```
@@ -45,6 +45,9 @@ In our script.js file, insert this code outside of any controller. Don't worry t
    }
  }])
 ```
-By default our show_content bool is false and printedText is set to an empty string. When the button is clicked it will call the print function and toggle the value of show_content. If show_content is toggled to true, then it will change the value of printedText to "Hello World", else it is set to an empty string again. The $scope glues expressions between the controller and the view, so this printedText expression is updated in our html will show up accordingly.
+Explanation of code:
+By default our show_content bool is false and printedText is set to an empty string. When the "Print" button is clicked it will call the print function and toggle the value of show_content. If show_content is toggled to true, then it will change the value of printedText to "Hello World", else it is set to an empty string again. The $scope glues expressions between the controller and the view, so this printedText expression is updated in our html will show up accordingly.
 
-Once you have saved these two files, try opening index.html in your browser! Test the button by clicking on it. "Hello World" should appear.
+Once you have saved these two files, try opening index.html in your browser! Open the "Print text" tab and test the Print button by clicking on it. "Hello World" should appear. Clicking on it again should remove the "Hello World".
+
+
