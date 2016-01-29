@@ -5,10 +5,10 @@ Before adding this button, please familiarize yourself with the concepts in the 
 When you clone the repository and open index.html in your browser, the "Print Text" tab is empty. 
 ![](http://i.imgur.com/RdFLiUT.png)
 
-After we add the Print text button to the tab, it should look like this.
+After we add the print button to the tab, it should look like this.
 ![](http://i.imgur.com/5TJgfVz.png)
 
-And when you press the Print text button, it should output "Hello World"
+And after we add the controller, it should output "Hello World" when you press the button.
 ![](http://i.imgur.com/F5ng5k6.png)
 
 To add the button and the text, we want to change the index.html file. 
