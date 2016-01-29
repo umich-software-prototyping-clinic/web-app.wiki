@@ -6,4 +6,5 @@ Open SublimeText, and use File > Open. Select the web-app-master folder and clic
 ![](http://i.imgur.com/PcA05nU.png)
 3. Use File > Save As. Save the file as 'keys.js'
 ![](http://i.imgur.com/dALxRVp.png)
+
 ### You can now go to step 6 in the [setup guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki)
