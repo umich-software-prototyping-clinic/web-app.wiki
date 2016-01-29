@@ -91,5 +91,5 @@ Now replace what is between the quotes with any message that you'd like! Make su
 
 For example, we can try
 ```
-$scope.printedText = "Goodbye cruel world";
+$scope.printedText = "Goodbye Cruel World";
 ```
