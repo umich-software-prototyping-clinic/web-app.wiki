@@ -32,18 +32,18 @@ Adding ng-click="print()" means that when the button is clicked, it will call th
 
 In our script.js file, insert this code outside of any controller. Don't worry too much about what this code means, but if you are curious, a brief explanation is below.
 ```
- .controller('print', ['$scope', function($scope){
-   $scope.show_content = false;
-   $scope.printedText = "";
+.controller('print', ['$scope', function($scope){
+  $scope.show_content = false; //this boolean tells us whether we should be displaying text
+  $scope.printedText = ""; //by default the printedText is empty so nothing will be shown
 
-   $scope.print = function() {
-     $scope.show_content = !$scope.show_content;
-     if($scope.show_content)
-       $scope.printedText = "Hello World";
-     else
-       $scope.printedText = "";
-   }
- }])
+  $scope.print = function() {
+    $scope.show_content = !$scope.show_content; //invert the value of show_content
+    if($scope.show_content) 
+      $scope.printedText = "Hello World";
+    else
+      $scope.printedText = "";
+  }
+}])
 ```
 Explanation of code:
 By default our show_content bool is false and printedText is set to an empty string. When the "Print" button is clicked it will call the print function and toggle the value of show_content. If show_content is toggled to true, then it will change the value of printedText to "Hello World", else it is set to an empty string again. The $scope glues expressions between the controller and the view, so this printedText expression is updated in our html will show up accordingly.
