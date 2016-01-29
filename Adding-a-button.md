@@ -12,7 +12,7 @@ And when you press the Print text button, it should output "Hello World"
 ![](http://i.imgur.com/M11vpP2.png)
 
 To add the button and the text, we want to change the index.html file. 
-Find these lines.
+Find these lines in index.html.
 ```
 <div id="print" class="tab-pane fade" ng-controller="print">
 //Code goes here
@@ -20,7 +20,7 @@ Find these lines.
 ```
 The above sets up a tab and links it to the print controller in the script.
 
-Then to add the button and the text, insert this code in place of the comment.
+Then to add the button and the text, replace the line that says 'code goes here' with this code.
 ```
 <p>
    {{printedText}}
