@@ -5,20 +5,20 @@ Before adding this button, please familiarize yourself with the concepts in the 
 When you clone the repository and open index.html in your browser, the "Print Text" tab is empty. 
 ![](http://i.imgur.com/RdFLiUT.png)
 
-After we add the print button to the tab, it should look like this.
+After changing index.html, it should look like this.
 ![](http://i.imgur.com/5TJgfVz.png)
 
-And after we add the controller, it should output "Hello World" when you press the button.
+After changing script.js, it should output "Hello World" when you press the button.
 ![](http://i.imgur.com/F5ng5k6.png)
 
-To add the button and the text, we want to change the index.html file. 
+First, to add the button and the text, we need to change the index.html file. 
 Find these lines in index.html.
 ```
 <div id="print" class="tab-pane fade" ng-controller="print">
 <!--code goes here-->
 </div>
 ```
-The above sets up a tab and links it to the print controller in the script.
+This sets up a tab and links it to the print controller in the script.
 
 Then to add the button and the text, replace the line that says 'code goes here' with this code.
 ```
