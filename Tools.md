@@ -14,4 +14,4 @@ Bootstrap and AngularJS have already been installed in the project page, but we 
 * [bootstrap](http://getbootstrap.com/), or for [custom styles](http://getbootstrap.com/customize/) - This is already included in index.html
 * [AngularJS](https://angularjs.org/) - This is already included in index.html
 
-##Great! Now that you have all of the tools, go to step 3 in the [setup guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Home)
+###Great! Now that you have all of the tools, go to step 3 in the [setup guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Home)
