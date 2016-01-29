@@ -89,7 +89,7 @@ Each of these is a different color button.
 Furthermore, we can make the button small by replacing "btn-lg" with "btn-sm"
 
 ### script.js
-We can change the text that is outputted by the print button to anything we want.
+We can change the text that is outputted by the print button to anything we want by changing script.js.
 
 Find this line that we pasted in
 ```
