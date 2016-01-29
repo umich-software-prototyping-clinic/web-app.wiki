@@ -61,6 +61,8 @@ By default our show_content bool is false and printedText is set to an empty str
 
 Once you have saved these two files, try opening index.html in your browser! Open the "Print text" tab and test the Print button by clicking on it. "Hello World" should appear. Clicking on it again should remove the "Hello World".
 
+![](http://i.imgur.com/F5ng5k6.png)
+
 # Try it yourself
 ### index.html
 Now we can try changing the button type and size in the index.html file.
