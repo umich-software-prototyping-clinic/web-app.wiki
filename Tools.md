@@ -2,7 +2,6 @@
 ### You can install all of the tools by clicking the links and following the instructions on the page
 ## Software to install
 * [Sublime Text 2](http://www.sublimetext.com/2) - You will use SublimeText to edit the code.
-* [GitHub Desktop App](https://desktop.github.com/) - The GitHub desktop app allows you to download this project to your computer.
 * _Recommended_ [Chrome Browser](https://www.google.com/chrome/) - You will need a web browser. We recommend chrome because we have developed the template app with chrome, but any other browser should work.
 
 ## Sign up for parse
