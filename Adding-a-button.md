@@ -72,7 +72,7 @@ Find this line that we pasted in
 <button type="button" class="btn btn-primary btn-lg " ng-click="print()">Press to Print</button>
 ```
 
-We can change the color/type of button by replacing "btn-primary" with any of the following:
+We can change the color/type of button by replacing "btn-primary" with any of the following Bootstrap custom buttons:
 
 1. btn-secondary
 
