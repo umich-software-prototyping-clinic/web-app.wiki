@@ -30,7 +30,7 @@ Then to add the button and the text, replace the line that says 'code goes here'
 The double curly brackets {{}} signify that printedText is an expression. We can change this value in the script file when the button is pressed. 
 Adding ng-click="print()" in the button means that when the button is clicked, it will call the print function which is in also in our script file.
 
-In our script.js file, insert this code outside of any controller. 
+In our script.js file, insert this code outside of any controller. Don't worry too much about what this code means, but if you are curious, a brief explanation is below.
 ```
  .controller('print', ['$scope', function($scope){
    $scope.show_content = false;
