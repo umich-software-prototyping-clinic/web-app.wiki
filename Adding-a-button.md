@@ -15,7 +15,7 @@ To add the button and the text, we want to change the index.html file.
 Find these lines in index.html.
 ```
 <div id="print" class="tab-pane fade" ng-controller="print">
-//Code goes here
+<!--code goes here-->
 </div>
 ```
 The above sets up a tab and links it to the print controller in the script.
