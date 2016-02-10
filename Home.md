@@ -21,5 +21,3 @@ You can open the entire project folder to switch files more easily. Try to see h
 Follow our [guide to adding a button](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Adding-a-button). You can view changes by reloading the page.
 10. **[Learn web development](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Tutorials)**
 For now, focus on HTML, Bootstrap and Angular.
-11. **Change the title.**You can change the name of the page with a [title tag in the head section](http://www.w3schools.com/tags/tag_title.asp).
-12. **Change the icon.** The pictures on tabs are called favicons. You can add one by following [these instructions](http://stackoverflow.com/questions/3103490/html-title-image).
