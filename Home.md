@@ -12,7 +12,7 @@ Follow the [GitHub instructions](https://github.com/umich-software-prototyping-c
 5. **Add the parse keys to the app**
 Follow the [parse keys guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Parse-Keys-Guide) to configure the app to work with your parse account.
 6. **Start the app**
-Right click on index.html and open it with your browser.
+Right click on index.html and open it with your browser (We used Google Chrome).
 7. **Look at the browser's developer tools.**
 In chrome, you can Ctrl-alt-I on Windows or Command+option+I on Mac. Chrome includes lots of tools that help you develop your page.
 8. **Look at the code**
