@@ -66,8 +66,12 @@ Once you have saved these two files, try opening index.html in your browser! Ope
 
 # Try it yourself
 ### index.html
-**Change the title.** You can change the name of the page with a [title tag in the head section](http://www.w3schools.com/tags/tag_title.asp).
+**Change the title.** 
+You can change the name of the page by changing the title tag in the <head> section from "Example Web App".
 
+```
+<title>Example Web App</title>
+```
 
 **Change the button type and size.** 
 
@@ -107,6 +111,4 @@ For example, we can try
 $scope.printedText = "Goodbye Cruel World";
 ```
 
-
-12. **Change the icon.** The pictures on tabs are called favicons. You can add one by following [these instructions](http://stackoverflow.com/questions/3103490/html-title-image).
 
