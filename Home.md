@@ -13,7 +13,7 @@ Follow the [parse keys guide](https://github.com/umich-software-prototyping-clin
 5. **Start the app**
 Right click on index.html and open it with your browser (We used Google Chrome).
 6. **Look at the browser's developer tools.**
-In chrome, you can Ctrl-alt-I on Windows or Command+option+I on Mac. Chrome includes lots of tools that help you develop your page.
+In chrome, you can Ctrl-shift-I on Windows or Command+option+I on Mac. Chrome includes lots of tools that help you develop your page.
 7. **Look at the code**
 You can open the entire project folder to switch files more easily. Try to see how the code corresponds to the page.
 8. **Add a button**
