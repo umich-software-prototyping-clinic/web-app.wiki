@@ -103,3 +103,7 @@ For example, we can try
 ```
 $scope.printedText = "Goodbye Cruel World";
 ```
+
+**Change the title.** You can change the name of the page with a [title tag in the head section](http://www.w3schools.com/tags/tag_title.asp).
+12. **Change the icon.** The pictures on tabs are called favicons. You can add one by following [these instructions](http://stackoverflow.com/questions/3103490/html-title-image).
+
