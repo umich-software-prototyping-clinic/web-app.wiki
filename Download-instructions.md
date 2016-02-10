@@ -4,4 +4,4 @@
 2. Unzip the download and open the web-app-master folder.
 ![](http://i.imgur.com/LLS3G8Q.png)
 
-### Now you have the template app and you can start developing! Go to step 5 in the [setup guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki)
+### Now you have the template app and you can start developing! Go to step 4 in the [setup guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki)
