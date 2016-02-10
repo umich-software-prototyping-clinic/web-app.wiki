@@ -1,6 +1,6 @@
 # Welcome to the Web app wiki!
 ### This is a template app for entrepreneurs building MVPs for Web apps.
-This wiki will guide you through downloading the app and starting to develop your app. You will need a personal computer. You will also need to be open to learning some development on your own. We will get you started and then guide you to some useful tutorials so that you can make your own app.
+This wiki will guide you through downloading the example app and starting to develop your own app. You will need a personal computer and need to be open to learning some development on your own. We will get you started and then guide you with some useful tutorials so that you can make your own app.
 
 Start by following these steps: 
 
