@@ -66,7 +66,10 @@ Once you have saved these two files, try opening index.html in your browser! Ope
 
 # Try it yourself
 ### index.html
-Now we can try changing the button type and size in the index.html file.
+**Change the title.** You can change the name of the page with a [title tag in the head section](http://www.w3schools.com/tags/tag_title.asp).
+
+
+**Change the button type and size.** 
 
 Find this line that we pasted in
 ```
@@ -104,6 +107,6 @@ For example, we can try
 $scope.printedText = "Goodbye Cruel World";
 ```
 
-**Change the title.** You can change the name of the page with a [title tag in the head section](http://www.w3schools.com/tags/tag_title.asp).
+
 12. **Change the icon.** The pictures on tabs are called favicons. You can add one by following [these instructions](http://stackoverflow.com/questions/3103490/html-title-image).
 
