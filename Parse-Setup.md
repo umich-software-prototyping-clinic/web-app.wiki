@@ -1,5 +1,6 @@
 # We will sign up for Parse
 You need your own parse account to use the template app. Accounts are free, but Parse starts charging after a certain level of activity. For an MVP, you will not reach that threshold.
+**NOTE: Right now there is currently no way to create accounts so you should use these login credentials. username: pvsingh94@gmail.com, pw: eecs498w16**
 
 1. Go to <a href="http://parse.com/" target="_blank">parse.com</a> and click the 'start now for free' button
 2. Signup and enter an app name. You can change the app name later if you need to.
