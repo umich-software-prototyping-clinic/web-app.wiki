@@ -8,10 +8,10 @@ You need your own parse account to use the template app. Accounts are free, but 
 ![](http://i.imgur.com/zi3u66y.png)
 ![](http://i.imgur.com/n0hLMDn.png)
 ![](http://i.imgur.com/y1ZtNEp.png)
-**Add a firstname column**
+**Add a firstname column** - The name should be 'firstname' 
 ![](http://i.imgur.com/EOi16GO.png)
 ![](http://i.imgur.com/KMQaVwT.png)
-**Add a lastname column**
+**Add a lastname column** - The name should be 'lastname'
 ![](http://i.imgur.com/fQGcXhA.png)
 3. Get your keys
 **Go to the settings tab. Then go to the keys page.**
