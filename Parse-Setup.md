@@ -21,6 +21,6 @@ You need your own parse account to use the template app. Accounts are free, but 
 You can simply paste the keys into a word document or some other temporary place. The copy button may not work, but selecting the text, right-clicking and selecting copy should work if this is an issue.
 ![](http://i.imgur.com/iERl043.png)
 
-##Great, you have setup parse
+##You have setup parse!
 We will add the keys to the project later. Finish up any steps on the [tools list](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Tools) and then proceed to step 3 of the [setup guide.](https://github.com/umich-software-prototyping-clinic/web-app/wiki)
 
