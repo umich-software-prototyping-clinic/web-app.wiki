@@ -14,6 +14,8 @@ This app uses [**Parse**](http://parse.com/) as the backend. Parse acts as a **d
 ## Technologies used here
 The template web app uses **Bootstrap** and **AngularJS.** **Bootstrap** is a CSS library that provides many of the CSS styles so that you don't have to write them. It also automatically changes the page when it's viewed on mobile so that you don't need to write an entire second mobile website. **AngularJS** is a JavaScript framework that makes adding functionality to the page easier.  
 
+##Glossary
+If you need to refer back to these terms later, please look at the [glossary](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Glossary)
 ## Getting started with this app
 Now, go on to step 2 on the [setup guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Home/)
 
