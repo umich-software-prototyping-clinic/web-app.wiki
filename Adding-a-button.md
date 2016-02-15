@@ -64,6 +64,9 @@ Once you have saved these two files, try opening index.html in your browser! Ope
 
 ![](http://i.imgur.com/F5ng5k6.png)
 
+## Great Job!
+This demo shows you the basic steps to add a feature on a page. For each element, you need the **HTML** element to display the element, like our button, and you need the **JavaScript** controller and/or function to make the element interactive.
+
 # Try it yourself
 ### index.html
 **Change the title.** 
@@ -94,7 +97,7 @@ We can change the color/type of button by replacing "btn-primary" with any of th
 
 Each of these is a different color button. 
 
-Furthermore, we can make the button small by replacing "btn-lg" with "btn-sm"
+Try exploring the <a href="http://getbootstrap.com/css/" target="_blank">Bootstrap component library</a> and see what else we can do to the button. This component library contains many other elements that you can easily tie together to create your web app.
 
 ### script.js
 We can change the text that is outputted by the print button to anything we want by changing **script.js**.
