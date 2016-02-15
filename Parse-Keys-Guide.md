@@ -7,5 +7,5 @@ Open **SublimeText**, and use **File > Open**. Select the **web-app-master** fol
 3. Use **File > Save As**. Save the file as '**keys.js**'
 ![](http://i.imgur.com/dALxRVp.png)
 
-## Great, you setup parse!
+## Now your app can talk to Parse!
 You can now go to step 5 in the [setup guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki)
