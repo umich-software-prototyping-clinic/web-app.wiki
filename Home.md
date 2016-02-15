@@ -11,11 +11,11 @@ Follow the [Download instructions](https://github.com/umich-software-prototyping
 4. **Add the parse keys to the app**
 Follow the [parse keys guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Parse-Keys-Guide) to configure the app to work with your parse account.
 5. **Start the app**
-Right click on index.html and open it with your browser (We used Google Chrome).
+Right click on **index.html** and open it with your browser (We used Google Chrome).
 6. **Look at the browser's developer tools.**
-In chrome, you can Ctrl-shift-i in Windows or Command+option+i on Mac. Chrome includes lots of tools that help you develop your page.
+In Chrome, you can Ctrl-shift-i in Windows or Command+option+i on Mac. Chrome includes lots of tools that help you develop your page.
 7. **Look at the code**
-You can open the entire project folder to switch files more easily. Open index.html and script.js in Sublime Try to see how the code corresponds to the page.
+You can open the entire project folder to switch files more easily. Open **index.html** and **script.js** in Sublime Text. Try to see how the code corresponds to the page.
 8. **Add a button**
 Follow our [guide to adding a button](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Adding-a-button). You can view changes by reloading the page.
 9. **[Learn web development](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Tutorials)**
