@@ -20,6 +20,7 @@ You need your own parse account to use the template app. Accounts are free, but 
 **Copy down the Application ID and JavaScript Key. Don't publish these because they identify your program to Parse.**
 You can simply paste the keys into a word document or some other temporary place. The copy button may not work, but selecting the text, right-clicking and selecting copy should work if this is an issue.
 ![](http://i.imgur.com/iERl043.png)
-**We will add the keys to the project later. Now you can go to step 3 on the [setup guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Home)**
+## Great, you have setup parse
+We will add the keys to the project later. Now you can go to step 3 on the [setup guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Home)**
 
 
