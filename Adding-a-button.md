@@ -2,19 +2,19 @@ This page will teach you how to add a button that prints "Hello World" when clic
 
 Before adding this button, please familiarize yourself with the concepts in the [Introduction](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Introduction-to-Web-App-Development).
 
-When you clone the repository and open index.html in your browser, the "Print Text" tab is empty. 
+When you clone the repository and open **index.html** in your browser, the "Print Text" tab is empty. 
 ![](http://i.imgur.com/RdFLiUT.png)
 
-After changing index.html, it should look like this.
+After changing **index.html**, it should look like this.
 ![](http://i.imgur.com/5TJgfVz.png)
 
-After changing script.js, it should output "Hello World" when you press the button.
+After changing **script.js**, it should output "Hello World" when you press the button.
 ![](http://i.imgur.com/F5ng5k6.png)
 
 # Changing index.html
 
 First, to add the button and the text, we need to change the index.html file. 
-Find these lines in index.html.
+Find these lines (63-56) in **index.html**.
 ```
 <div id="print" class="tab-pane fade" ng-controller="print">
 <!--code goes here-->
@@ -38,8 +38,8 @@ We have our button added now, so try saving index.html and opening it in a brows
 
 # Changing script.js
 
-Clicking on the button right now doesn't do anything, so we have to change the script.js file and add a controller.
-In our script.js file, insert this code where a comment says "code to print text". 
+Clicking on the button right now doesn't do anything, so we have to change the **script.js** file and add a controller.
+In our **script.js** file, insert this code where a comment says "code to print text" on line 42. 
 ```
 .controller('print', ['$scope', function($scope){
   $scope.show_content = false; //this boolean tells us whether we should be displaying text
@@ -97,7 +97,7 @@ Each of these is a different color button.
 Furthermore, we can make the button small by replacing "btn-lg" with "btn-sm"
 
 ### script.js
-We can change the text that is outputted by the print button to anything we want by changing script.js.
+We can change the text that is outputted by the print button to anything we want by changing **script.js**.
 
 Find this line that we pasted in
 ```
