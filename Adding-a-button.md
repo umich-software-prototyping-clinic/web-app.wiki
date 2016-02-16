@@ -42,7 +42,7 @@ Clicking on the button right now doesn't do anything, so we have to change the *
 In our **script.js** file, insert this code where a comment says "code to print text" on line 42. 
 ```
 .controller('print', ['$scope', function($scope){
-  $scope.show_content = false; //this boolean tells us whether we should be displaying text
+  $scope.show_content = false; //this variable is true or false and tells us whether we should be displaying text
   $scope.printedText = ""; //by default the printedText is empty so nothing will be shown
 
   $scope.print = function() {
