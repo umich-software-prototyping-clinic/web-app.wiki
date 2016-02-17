@@ -8,7 +8,7 @@ A website is a collection of files that one computer, called the **server**, sen
 ## Front End Files
 The **front end** of a website is the files that are sent to the client machine. Generally, there are three types of files to write for a full front end: **HTML**, **CSS**, and **JavaScript**. **HTML** describes the elements of the page: text, buttons, links, etc. **CSS** describes the styling of the page: how those HTML elements actually look, such as color, shape, placement, etc. **JavaScript** is a programming language that websites use to add interactivity: make a button do something, get more data, etc. 
 
-You will view the app in a browser on our own computer. Your web browser can read a HTML file on your computer just like Microsoft Word can read a .doc file on your computer. Later, we will add instructions to publish the page to the internet so that anyone can use it.
+You will view the app in a browser on our own computer. Your web browser can read a HTML file on your computer just like Microsoft Word can read a .doc file on your computer. Right now, other people cannot access your app from the internet, but later, we will add instructions to publish the page to the internet so that anyone can use it.
 
 ## Server Backend
 This app uses [**Parse**](http://parse.com/) as the backend. Parse acts as a **database**, so any data that the app needs to keep track of goes into Parse. Currently, the database just has a user table, but parse allows for many more complex tables and relationships between those tables. 
