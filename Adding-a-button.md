@@ -5,7 +5,7 @@ Before adding this button, please familiarize yourself with the concepts in the 
 First let's **open the app**. Right click on **index.html** and open it with your browser (We used Google Chrome).
 
 
-When you clone the repository and open **index.html** in your browser, the "Print Text" tab is empty. 
+When you open **index.html** in your browser, go to the "Print Text" tab and you'll see that it is empty. 
 ![](http://i.imgur.com/RdFLiUT.png)
 
 After changing **index.html**, it should look like this.
