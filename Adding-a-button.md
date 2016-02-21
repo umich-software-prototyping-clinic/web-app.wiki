@@ -15,9 +15,9 @@ After we complete the next few sections it will look like this.
 It will output "Hello World" when you press the button.
 ![](http://i.imgur.com/F5ng5k6.png)
 
-Now let's **Look at the code**. You can open the entire project folder to switch files more easily. Open **index.html** and **script.js** in Sublime Text. Try to see how the code corresponds to the page. 
-
 # Changing index.html
+
+Now let's look at the code. Open the entire project folder to switch files more easily. Then open **index.html** and **script.js** in Sublime Text. Try to see how the code corresponds to the page. 
 
 First, to add the button and the text, we need to change the index.html file. 
 Find these lines (63-56) in **index.html**.
