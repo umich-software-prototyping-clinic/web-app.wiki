@@ -2,13 +2,7 @@ This page will teach you how to add a button that prints "Hello World" when clic
 
 Before adding this button, please familiarize yourself with the concepts in the [Introduction](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Introduction-to-Web-App-Development).
 
-1. **Open the app**
-Right click on **index.html** and open it with your browser (We used Google Chrome).
-
-2. **Look at the code**
-You can open the entire project folder to switch files more easily. Open **index.html** and **script.js** in Sublime Text. Try to see how the code corresponds to the page. 
-
-3. **Now let's try adding a button!**
+First let's **open the app**. Right click on **index.html** and open it with your browser (We used Google Chrome).
 
 
 When you clone the repository and open **index.html** in your browser, the "Print Text" tab is empty. 
@@ -19,6 +13,8 @@ After changing **index.html**, it should look like this.
 
 After changing **script.js**, it should output "Hello World" when you press the button.
 ![](http://i.imgur.com/F5ng5k6.png)
+
+Now let's **Look at the code**. You can open the entire project folder to switch files more easily. Open **index.html** and **script.js** in Sublime Text. Try to see how the code corresponds to the page. 
 
 # Changing index.html
 
