@@ -10,7 +10,7 @@ Start by following these steps:
 Follow the [Download instructions](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Download-instructions) to copy the project files.
 4. **Add the parse keys to the app**
 Follow the [parse keys guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Parse-Keys-Guide) to configure the app to work with your parse account.
-8. **Add a button**
+5. **Learn how to Add a button**
 Follow our [guide to adding a button](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Adding-a-button). You can view changes by reloading the page.
-9. **[Learn web development](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Tutorials)**
+6. **[Learn web development](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Tutorials)**
 For now, focus on HTML, Bootstrap and Angular.
