@@ -9,10 +9,10 @@ When you open **index.html** in your browser, go to the "Print Text" tab and you
 
 ![](http://i.imgur.com/RdFLiUT.png)
 
-After changing **index.html**, it should look like this.
+After we complete the next few sections it will look like this.
 ![](http://i.imgur.com/5TJgfVz.png)
 
-After changing **script.js**, it should output "Hello World" when you press the button.
+It will output "Hello World" when you press the button.
 ![](http://i.imgur.com/F5ng5k6.png)
 
 Now let's **Look at the code**. You can open the entire project folder to switch files more easily. Open **index.html** and **script.js** in Sublime Text. Try to see how the code corresponds to the page. 
