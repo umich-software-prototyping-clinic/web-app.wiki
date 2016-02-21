@@ -2,7 +2,7 @@ This page will teach you how to add a button that prints "Hello World" when clic
 
 Before adding this button, please familiarize yourself with the concepts in the [Introduction](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Introduction-to-Web-App-Development).
 
-1.. **Open the app**
+1. **Open the app**
 Right click on **index.html** and open it with your browser (We used Google Chrome).
 
 2. **Look at the code**
