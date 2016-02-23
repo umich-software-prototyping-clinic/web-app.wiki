@@ -20,7 +20,7 @@ It will output "Hello World" when you press the button.
 Now let's look at the code. Open the entire project folder to switch files more easily. Then open **index.html** and **script.js** in Sublime Text. Try to see how the code corresponds to the page. 
 
 First, to add the button and the text, we need to change the index.html file. 
-Find these lines (63-56) in **index.html**.
+Find these lines (63-65) in **index.html**.
 ```
 <div id="print" class="tab-pane fade" ng-controller="print">
 <!--code goes here-->
@@ -30,10 +30,11 @@ This sets up a tab and links it to the print controller in the script.
 
 Then to add the button and the text, replace the line that says 'code goes here' with this code.
 ```
-<p>
-   {{printedText}}
-</p>
-<button type="button" class="btn btn-primary btn-lg " ng-click="print()">Press to Print</button>
+   <p ng-show="show_content">
+      {{printedText}}
+   </p>
+   <input ng-model="printedText" id="textInput" type="text"></input>
+   <button type="button" class="btn btn-primary btn-lg " ng-click="print()">Press to Print</button>
 ```
 The double curly brackets {{}} signify that printedText is an expression. We can change this value in the script file when the button is pressed. 
 Adding ng-click="print()" means that when the button is clicked, it will call the print function which is in also in our script file.
@@ -45,18 +46,15 @@ We have our button added now, so try saving index.html and opening it in a brows
 # Changing script.js
 
 Clicking on the button right now doesn't do anything, so we have to change the **script.js** file and add a controller.
-In our **script.js** file, insert this code where a comment says "code to print text" on line 42. 
+In our **script.js** file, insert this code where a comment says "code to print text" on line 46. 
 ```
-.controller('print', ['$scope', function($scope){
+.controller('print', ['$scope','ParseSvc', function($scope, ParseSvc){
   $scope.show_content = false; //this variable is true or false and tells us whether we should be displaying text
   $scope.printedText = ""; //by default the printedText is empty so nothing will be shown
 
   $scope.print = function() {
     $scope.show_content = !$scope.show_content; //invert the value of show_content
-    if($scope.show_content) 
-      $scope.printedText = "Hello World";
-    else
-      $scope.printedText = "";
+    ParseSvc.printClicked($scope.printedText);
   }
 }])
 ```
