@@ -5,7 +5,6 @@
 * _Recommended_ [Chrome Browser](https://www.google.com/chrome/) - You will need a web browser. We recommend chrome because we have developed the template app with chrome, but any other browser should work.
 
 ## Sign up for parse
-**You will need to follow our [parse setup guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Parse-Setup)**
 * [Parse](http://parse.com/) - Parse is a free (for small projects) database setup and maintained for you.
 
 ## Preinstalled
