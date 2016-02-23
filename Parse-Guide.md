@@ -11,7 +11,7 @@ You need your own parse account to use the template app. Accounts are free, but 
 ![](http://i.imgur.com/y1ZtNEp.png)
 **Add a name column** - The name should be 'name' 
 ![](http://i.imgur.com/EOi16GO.png)
-![](http://i.imgur.com/KMQaVwT.png)
+![](http://i.imgur.com/umohE4m.png)
 3. Get your keys
 **Go to the settings tab. Then go to the keys page.**
 ![](http://i.imgur.com/1zypkvT.png)
