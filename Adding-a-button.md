@@ -9,7 +9,7 @@ When you open **index.html** in your browser, go to the "Print Text" tab and you
 
 ![](http://i.imgur.com/RdFLiUT.png)
 
-After completimh the next few sections it will look like this.
+After completing the next few sections it will look like this.
 ![](http://i.imgur.com/5TJgfVz.png)
 
 It will output "Hello World" when you press the button.
