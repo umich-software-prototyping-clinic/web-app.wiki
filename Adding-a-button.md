@@ -9,7 +9,7 @@ When you open **index.html** in your browser, go to the "Print Text" tab and you
 
 ![](http://i.imgur.com/RdFLiUT.png)
 
-After we complete the next few sections it will look like this.
+After completimh the next few sections it will look like this.
 ![](http://i.imgur.com/5TJgfVz.png)
 
 It will output "Hello World" when you press the button.
@@ -19,7 +19,7 @@ It will output "Hello World" when you press the button.
 
 Now let's look at the code. Open the entire project folder to switch files more easily. Then open **index.html** and **script.js** in Sublime Text. Try to see how the code corresponds to the page. 
 
-First, to add the button and the text, we need to change the index.html file. 
+First, to add the button and the text, you need to change the index.html file. 
 Find these lines (63-65) in **index.html**.
 ```
 <div id="print" class="tab-pane fade" ng-controller="print">
@@ -36,7 +36,7 @@ Then to add the button and the text, replace the line that says 'code goes here'
    <input ng-model="printedText" id="textInput" type="text"></input>
    <button type="button" class="btn btn-primary btn-lg " ng-click="print()">Press to Print</button>
 ```
-The double curly brackets {{}} signify that printedText is an expression. We can change this value in the script file when the button is pressed. 
+The double curly brackets {{}} signify that printedText is an expression. You can change this value in the script file. 
 Adding ng-click="print()" means that when the button is clicked, it will call the print function which is in also in our script file.
 
 We have our button added now, so try saving index.html and opening it in a browser. Go to the "Print Text" tab. It should look like this:
