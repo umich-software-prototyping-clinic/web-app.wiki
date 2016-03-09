@@ -37,19 +37,19 @@ Then to add the button and the text, replace the line that says 'code goes here'
    <button type="button" class="btn btn-primary btn-lg " ng-click="print()">Press to Print</button>
 ```
 The double curly brackets {{}} signify that printedText is an expression. You can change this value in the script file. 
-Adding ng-click="print()" means that when the button is clicked, it will call the print function which is in also in our script file.
+Adding ng-click="print()" means that when the button is clicked, it will call the print function which is in also in the script file.
 
-We have our button added now, so try saving index.html and opening it in a browser. Go to the "Print Text" tab. It should look like this:
+You have your button added now, so try saving index.html and opening it in a browser. Go to the "Print Text" tab. It should look like this:
 
 ![](http://i.imgur.com/5TJgfVz.png)
 
 # Changing script.js
 
-Clicking on the button right now doesn't do anything, so we have to change the **script.js** file and add a controller.
-In our **script.js** file, insert this code where a comment says "code to print text" on line 46. 
+Clicking on the button right now doesn't do anything, so you have to change the **script.js** file and add a controller.
+In the **script.js** file, insert this code where a comment says "code to print text" on line 46. 
 ```
 .controller('print', ['$scope','ParseSvc', function($scope, ParseSvc){
-  $scope.show_content = false; //this variable is true or false and tells us whether we should be displaying text
+  $scope.show_content = false; //this variable is true or false and tells us whether it should be displaying text
   $scope.printedText = ""; //by default the printedText is empty so nothing will be shown
 
   $scope.print = function() {
@@ -62,14 +62,14 @@ In our **script.js** file, insert this code where a comment says "code to print 
 Don't worry too much about what this code means right now, but if you are curious, a brief explanation is below.
 
 **Optional explanation of code:**
-show_content can have the value of either true or false. By default our show_content is false and printedText is set to an empty string. When the "Print" button is clicked it will call the print function and toggle the value of show_content. If show_content is toggled to true, then it will change the value of printedText to "Hello World", else it is set to an empty string again. The $scope glues expressions between the controller and the view, so this printedText expression is updated in our html will show up accordingly.The $ prefix denotes that the scope object belongs to the core of Angular.
+show_content can have the value of either true or false. By default show_content is false and printedText is set to an empty string. When the "Print" button is clicked it will call the print function and toggle the value of show_content. If show_content is toggled to true, then it will change the value of printedText to "Hello World", else it is set to an empty string again. The $scope glues expressions between the controller and the view, so this printedText expression is updated in the html will show up accordingly.The $ prefix denotes that the scope object belongs to the core of Angular.
 
 Once you have saved these two files, try opening index.html in your browser! Open the "Print text" tab and test the Print button by clicking on it. "Hello World" should appear. Clicking on it again should remove the "Hello World".
 
 ![](http://i.imgur.com/F5ng5k6.png)
 
 ## Great Job!
-This demo shows you the basic steps to add a feature on a page. For each element, you need the **HTML** element to display the element, like our button, and you need the **JavaScript** controller and/or function to make the element interactive.
+This demo shows you the basic steps to add a feature on a page. For each element, you need the **HTML** element to display the element, like the button, and you need the **JavaScript** controller and/or function to make the element interactive.
 
 # Try it yourself
 ### index.html
@@ -82,12 +82,12 @@ You can change the name of the page by changing the title tag in the <head> sect
 
 **Change the button type and size.** 
 
-Find this line that we pasted in
+Find this line that you pasted in earlier
 ```
 <button type="button" class="btn btn-primary btn-lg " ng-click="print()">Press to Print</button>
 ```
 
-We can change the color/type of button by replacing "btn-primary" with any of the following Bootstrap custom buttons:
+You can change the color/type of button by replacing "btn-primary" with any of the following Bootstrap custom buttons:
 
 1. btn-secondary
 
@@ -101,19 +101,19 @@ We can change the color/type of button by replacing "btn-primary" with any of th
 
 Each of these is a different color button. 
 
-Try exploring the <a href="http://getbootstrap.com/css/" target="_blank">Bootstrap component library</a> and see what else we can do to the button. This component library contains many other elements that you can easily tie together to create your web app.
+Try exploring the <a href="http://getbootstrap.com/css/" target="_blank">Bootstrap component library</a> and see what else you can do to the button. This component library contains many other elements that you can easily tie together to create your web app.
 
 ### script.js
-We can change the text that is outputted by the print button to anything we want by changing **script.js**.
+You can change the text that is outputted by the print button to anything you want by changing **script.js**.
 
-Find this line that we pasted in
+Find this line that you pasted in
 ```
 $scope.printedText = "Hello World";
 ```
 
 Now replace what is between the quotes with any message that you'd like! Make sure you keep the quotes around your message though!
 
-For example, we can try
+For example, you can try
 ```
 $scope.printedText = "Goodbye Cruel World";
 ```
