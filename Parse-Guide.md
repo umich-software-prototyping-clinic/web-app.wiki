@@ -1,4 +1,4 @@
-# Use our Parse account or yours if you already have one
+# Use our Parse account
 
 1. Go to <a href="http://parse.com/" target="_blank">parse.com</a>. **IMPORTANT: Right now there is currently no way to create accounts so you should use these login credentials. username: pvsingh94@gmail.com, pw: eecs498w16**
 2. Enter an app name. You can change the app name later if you need to.
