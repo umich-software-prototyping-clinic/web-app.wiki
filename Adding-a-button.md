@@ -61,7 +61,7 @@ In the **script.js** file, insert this code where a comment says "code to print 
 Don't worry too much about what this code means right now, but if you are curious, a brief explanation is below.
 
 **Optional explanation of code:**
-show_content can have the value of either true or false. By default show_content is false and printedText is set to an empty string. When the "Print" button is clicked it will call the print function and toggle the value of show_content. If show_content is toggled to true, then it will change the value of printedText to whatever text is inputted, else it is set to an empty string again. The $scope glues expressions between the controller and the view, so this printedText expression is updated in the html will show up accordingly.The $ prefix denotes that the scope object belongs to the core of Angular.
+show_content can have the value of either true or false. By default show_content is false and printedText is set to an empty string. When the "Print" button is clicked it will call the print function and toggle the value of show_content. If show_content is toggled to true, then it will change the value of printedText to whatever text the user input to the box, else it is set to an empty string again. The $scope glues expressions between the controller and the view, so this printedText expression is updated in the html will show up accordingly.The $ prefix denotes that the scope object belongs to the core of Angular.
 
 Once you have saved these two files, try opening index.html in your browser! Open the "Print text" tab and test the Print button by clicking on it. "Hello World" should appear. Clicking on it again should remove the "Hello World".
 
@@ -103,18 +103,6 @@ Each of these is a different color button.
 Try exploring the <a href="http://getbootstrap.com/css/" target="_blank">Bootstrap component library</a> and see what else you can do to the button. This component library contains many other elements that you can easily tie together to create your web app.
 
 ### script.js
-You can change the text that is outputted by the print button to anything you want by changing **script.js**.
 
-Find this line that you pasted in
-```
-$scope.printedText = "Hello World";
-```
-
-Now replace what is between the quotes with any message that you'd like! Make sure you keep the quotes around your message though!
-
-For example, you can try
-```
-$scope.printedText = "Goodbye Cruel World";
-```
 
 
