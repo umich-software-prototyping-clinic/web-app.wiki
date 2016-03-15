@@ -36,8 +36,7 @@ Then to add the button and the text, replace the line that says 'code goes here'
    <input ng-model="printedText" id="textInput" type="text"></input>
    <button type="button" class="btn btn-primary btn-lg " ng-click="print()">Press to Print</button>
 ```
-The double curly brackets {{}} signify that printedText is an expression. You can change this value in the script file. 
-Adding ng-click="print()" means that when the button is clicked, it will call the print function which is in also in the script file.
+The double curly brackets {{}} signify that printedText is an expression. Adding ng-click="print()" means that when the button is clicked, it will call the print function which is in the script file.
 
 You have your button added now, so try saving index.html and opening it in a browser. Go to the "Print Text" tab. It should look like this:
 
@@ -62,7 +61,7 @@ In the **script.js** file, insert this code where a comment says "code to print 
 Don't worry too much about what this code means right now, but if you are curious, a brief explanation is below.
 
 **Optional explanation of code:**
-show_content can have the value of either true or false. By default show_content is false and printedText is set to an empty string. When the "Print" button is clicked it will call the print function and toggle the value of show_content. If show_content is toggled to true, then it will change the value of printedText to "Hello World", else it is set to an empty string again. The $scope glues expressions between the controller and the view, so this printedText expression is updated in the html will show up accordingly.The $ prefix denotes that the scope object belongs to the core of Angular.
+show_content can have the value of either true or false. By default show_content is false and printedText is set to an empty string. When the "Print" button is clicked it will call the print function and toggle the value of show_content. If show_content is toggled to true, then it will change the value of printedText to whatever text is inputted, else it is set to an empty string again. The $scope glues expressions between the controller and the view, so this printedText expression is updated in the html will show up accordingly.The $ prefix denotes that the scope object belongs to the core of Angular.
 
 Once you have saved these two files, try opening index.html in your browser! Open the "Print text" tab and test the Print button by clicking on it. "Hello World" should appear. Clicking on it again should remove the "Hello World".
 
