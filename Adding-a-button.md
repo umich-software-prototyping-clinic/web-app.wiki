@@ -12,7 +12,7 @@ When you open **index.html** in your browser, go to the "Print Text" tab and you
 After completing the next few sections it will look like this.
 ![](http://i.imgur.com/E7Cwzxm.png?1)
 
-It will output "Hello World" when you press the button.
+It will output the text you typed in when you press the button.
 ![](http://i.imgur.com/3dBSNO9.png?1)
 
 # Changing index.html
