@@ -81,14 +81,17 @@ Try exploring the <a href="http://getbootstrap.com/css/" target="_blank">Bootstr
 
 ###Change the button color
 For this you'll need to search through the bootstrap libraries for button styles. You can also change the size and other properties.
+
 ![](https://i.imgur.com/WJ3Z52O.png)
 
 ###Change the button text
-You'll need to use html.
+You'll just need to use html.
+
 ![](https://i.imgur.com/Cqxp2Ds.png)
 
 ###Add a slider and print the value
 This requires two pieces: the slider and the text printing. The slider is a [basic HTML input element](http://www.w3schools.com/html/html_form_input_types.asp). Use angular to tie the value of the slider to the printed text.
+
 ![](https://i.imgur.com/vCunPp4.gif)
 
 
