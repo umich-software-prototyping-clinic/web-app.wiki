@@ -30,11 +30,16 @@ This sets up a tab and links it to the print controller in the script.
 
 Then to add the button and the text, replace the line that says 'code goes here' with this code.
 ```
-   <p ng-show="show_content">
-      {{printedText}}
-   </p>
-   <input ng-model="printedText" id="textInput" type="text"></input>
-   <button type="button" class="btn btn-primary btn-lg " ng-click="print()">Press to Print</button>
+   <div class="row">
+     <div class="col-md-4">
+       <p ng-show="show_content">
+         {{printedText}}
+       </p>
+       <input ng-model="printedText" id="textInput" type="text"></input>
+       <button type="button" class="btn btn-primary btn-lg " ng-click="print()">Press to Print</button>
+     </div>
+   </div>
+
 ```
 The double curly brackets {{}} signify that printedText is an expression. Adding ng-click="print()" means that when the button is clicked, it will call the print function which is in the script file.
 
