@@ -70,39 +70,27 @@ Once you have saved these two files, try opening index.html in your browser! Ope
 ## Great Job!
 This demo shows you the basic steps to add a feature on a page. For each element, you need the **HTML** element to display the element, like the button, and you need the **JavaScript** controller and/or function to make the element interactive.
 
-# Try it yourself
-### index.html
-**Change the title.** 
-You can change the name of the page by changing the title tag in the <head> section from "Example Web App".
+###Change the title.** 
+You can change the name of the page by changing the title tag in the <head> section of **index.html** from "Example Web App".
 
 ```
 <title>Example Web App</title>
 ```
+# Try it yourself!
+Try exploring the <a href="http://getbootstrap.com/css/" target="_blank">Bootstrap component library</a> and see what else you can add. This component library contains many other elements that you can easily tie together to create your web app. We've included some example exercises below with answers in the file advanced.txt that comes with the app.
 
-**Change the button type and size.** 
+###Change the button color
+For this you'll need to search through the bootstrap libraries for button styles. You can also change the size and other properties.
+![](https://i.imgur.com/WJ3Z52O.png)
 
-Find this line that you pasted in earlier
-```
-<button type="button" class="btn btn-primary btn-lg " ng-click="print()">Press to Print</button>
-```
+###Change the button text
+You'll need to use html.
+![](https://i.imgur.com/Cqxp2Ds.png)
 
-You can change the color/type of button by replacing "btn-primary" with any of the following Bootstrap custom buttons:
+###Add a slider and print the value
+This requires two pieces: the slider and the text printing. The slider is a [basic HTML input element](http://www.w3schools.com/html/html_form_input_types.asp). Use angular to tie the value of the slider to the printed text.
+![](https://i.imgur.com/vCunPp4.gif)
 
-1. btn-secondary
-
-2. btn-success
-
-3. btn-info
-
-4. btn-warning
-
-5. btn-danger
-
-Each of these is a different color button. 
-
-Try exploring the <a href="http://getbootstrap.com/css/" target="_blank">Bootstrap component library</a> and see what else you can do to the button. This component library contains many other elements that you can easily tie together to create your web app.
-
-### script.js
 
 
 
