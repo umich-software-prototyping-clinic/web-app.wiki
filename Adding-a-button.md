@@ -45,7 +45,7 @@ The double curly brackets {{}} signify that printedText is an expression. Adding
 
 You have your button added now, so try saving index.html and opening it in a browser. Go to the "Print Text" tab. It should look like this:
 
-![](http://i.imgur.com/5TJgfVz.png)
+![](http://i.imgur.com/E7Cwzxm.png?1)
 
 # Changing script.js
 
