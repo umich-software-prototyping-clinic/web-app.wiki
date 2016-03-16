@@ -68,9 +68,9 @@ Don't worry too much about what this code means right now, but if you are curiou
 **Optional explanation of code:**
 show_content can have the value of either true or false. By default show_content is false and printedText is set to an empty string. When the "Print" button is clicked it will call the print function and toggle the value of show_content. If show_content is toggled to true, then it will change the value of printedText to whatever text the user input to the box, else it is set to an empty string again. The $scope glues expressions between the controller and the view, so this printedText expression is updated in the html will show up accordingly.The $ prefix denotes that the scope object belongs to the core of Angular.
 
-Once you have saved these two files, try opening index.html in your browser! Open the "Print text" tab and test the Print button by clicking on it. "Hello World" should appear. Clicking on it again should remove the "Hello World".
+Once you have saved these two files, try opening index.html in your browser! Open the "Print text" tab, type something into the text box, and click the button.  
 
-![](http://i.imgur.com/F5ng5k6.png)
+![](http://i.imgur.com/3dBSNO9.png?1)
 
 ## Great Job!
 This demo shows you the basic steps to add a feature on a page. For each element, you need the **HTML** element to display the element, like the button, and you need the **JavaScript** controller and/or function to make the element interactive.
