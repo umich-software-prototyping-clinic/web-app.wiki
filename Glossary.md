@@ -25,6 +25,7 @@ If you're here, you've found Github. Github is a platform for storing your git f
 
 **HTML**  
 Hyper Text Markup Language. HTML describes the elements of a page, such as sections of text, buttons, etc. Web browsers render the HTML for the user.
+
 **Integrated Development Environment (IDE)**   
 An IDE is a place where you can write your code, turn it from human readable words into machine readable information (compile) and run your code.  
 
