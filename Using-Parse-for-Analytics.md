@@ -19,7 +19,7 @@ Navigate to the Analytics tab, and then play around with the metrics provided fo
 
 
 ###Customized Analytics  
-Custom analytics that are relevant to your specific application requirements can be implemented in a platform specific way. This guide will feature implementing analytics for an Android application, for other platforms please reference the parse API guides:  
+Custom analytics that are relevant to your specific application requirements can be implemented in a platform specific way. This guide will feature implementing analytics for a web application, for other platforms please reference the parse API guides:  
 
 [Android API Reference](https://parse.com/docs/android/guide#analytics-app-open-amp-push-analytics)  
 [Javascript API Reference (for web)](https://parse.com/docs/js/api/classes/Parse.Analytics.html)  
