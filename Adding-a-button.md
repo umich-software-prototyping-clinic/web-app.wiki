@@ -94,11 +94,14 @@ You'll just need to use html.
 
 ![](https://i.imgur.com/Cqxp2Ds.png)
 
-###Add a slider and print the value
-This requires two pieces: the slider and the text printing. The slider is a [basic HTML input element](http://www.w3schools.com/html/html_form_input_types.asp). Use angular to tie the value of the slider to the printed text.
+###A selector that changes the styling
+This requires two pieces: radio buttons and the style changing. The radio buttons are a [basic HTML input element](http://www.w3schools.com/html/html_form_input_types.asp). We will use angular bindings to code the logic behind changing the style. The [ng-class directive](https://docs.angularjs.org/api/ng/directive/ngClass) will be useful for the second part. The styles used here are classes built into bootstrap. To get toggling working properly, [this stackoverflow answer](http://stackoverflow.com/questions/21945317/how-to-add-checked-class-to-a-radio-button-in-angularjs) should help you get  started.
 
-![](https://i.imgur.com/vCunPp4.gif)
+**Normal**
+![](http://i.imgur.com/9rxspV0.png)
 
+**Error**
+![](http://i.imgur.com/O1YQGRb.png)
 
 
 
