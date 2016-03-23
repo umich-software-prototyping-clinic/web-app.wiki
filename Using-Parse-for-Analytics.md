@@ -25,3 +25,15 @@ Custom analytics that are relevant to your specific application requirements can
 [Javascript API Reference (for web)](https://parse.com/docs/js/api/classes/Parse.Analytics.html)  
 [iOS API Reference](https://parse.com/docs/ios/api/Classes/PFAnalytics.html)  
 
+script.js currently tracks several analytics. It tracks the number of times the print button has been pressed, the number of times the app has been opened, and the number of logins and signups. 
+
+There are several ways to view these analytics. 
+
+The three ways are Table, Time Series, and Raw. 
+![Explorer](http://i.imgur.com/M5r12Qx.png)
+
+View the API events as a Time Series by running a query similar to the one shown below.
+![API Events](http://i.imgur.com/6sz6ZgJ.png)
+
+View the Custom events as a Time Series by running a query similar to the one shown below.
+![Custom Events](http://i.imgur.com/JeXd6VD.png)
