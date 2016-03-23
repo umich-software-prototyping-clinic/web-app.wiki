@@ -27,9 +27,8 @@ Custom analytics that are relevant to your specific application requirements can
 
 script.js currently tracks several analytics. It tracks the number of times the print button has been pressed, the number of times the app has been opened, and the number of logins and signups. 
 
-There are several ways to view these analytics. 
+There are three formats to view these analytics: Table, Time Series, and Raw. 
 
-The three ways are Table, Time Series, and Raw. 
 ![Explorer](http://i.imgur.com/M5r12Qx.png)
 
 View the API events as a Time Series by running a query similar to the one shown below. Make sure to adjust the time range as desired and group by event type.
