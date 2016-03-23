@@ -32,7 +32,7 @@ There are several ways to view these analytics.
 The three ways are Table, Time Series, and Raw. 
 ![Explorer](http://i.imgur.com/M5r12Qx.png)
 
-View the API events as a Time Series by running a query similar to the one shown below.
+View the API events as a Time Series by running a query similar to the one shown below. Make sure to adjust the time range as desired and group by event type.
 ![API Events](http://i.imgur.com/6sz6ZgJ.png)
 
 View the Custom events as a Time Series by running a query similar to the one shown below.
