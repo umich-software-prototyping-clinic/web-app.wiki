@@ -9,13 +9,13 @@ In order to access these go to your applications:
 https://parse.com/apps  
 
 Select your desired application:  
-![Parse Application Selection Screen](http://i.imgur.com/VN5wORB.png)  
+![Parse Application Selection Screen](http://i.imgur.com/RCknSSa.png)  
 
 Navigate to the Analytics tab, and then play around with the metrics provided for your application:  
-![Active Users](http://i.imgur.com/iVfn4ZI.png)  
+![Active Users](http://i.imgur.com/soNC1TN.png)  
 
 
-![Request Tracking](http://i.imgur.com/19b9D9D.png)  
+![Request Tracking](http://i.imgur.com/WX8m4HW.png)  
 
 
 ###Customized Analytics  
@@ -27,7 +27,7 @@ Custom analytics that are relevant to your specific application requirements can
 
 script.js currently tracks several analytics. It tracks the number of times the print button has been pressed, the number of times the app has been opened, and the number of logins and signups. 
 
-There are three formats to view these analytics: Table, Time Series, and Raw. 
+There are three formats to view these analytics: Chart, Table, and JSON. 
 ![Explorer](http://i.imgur.com/M5r12Qx.png)
 
 View the API events as a Time Series by running a query similar to the one shown below.  Make sure to adjust the time range as desired and group by event type.
