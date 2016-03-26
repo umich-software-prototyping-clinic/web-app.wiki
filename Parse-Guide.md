@@ -2,7 +2,7 @@
 
 1. Go to <a href="http://parse.com/" target="_blank">parse.com</a>. **Right now there is currently no way to create accounts so you should use these login credentials. username: pvsingh94@gmail.com, pw: eecs498w16**
 2. Enter an app name. You can change the app name later if you need to.
-3. Add a user
+3. Add a user: 
 **In the Core tab, add a User class.**
 ![](http://i.imgur.com/EHDdEaR.png)
 ![](http://i.imgur.com/JF8Qf1D.png)
