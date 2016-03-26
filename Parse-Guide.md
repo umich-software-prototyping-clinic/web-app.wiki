@@ -18,7 +18,6 @@ You can simply paste the keys into a word document or some other temporary place
 
 
 # Add keys to the app
-### You should have the two keys from the [parse guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Parse-Setup). If you don't have these, complete that guide and come back here.
 1. Open the project in SublimeText
 Open **SublimeText**, and use **File > Open**. Select the **web-app-master** folder and click the open button. This will open the whole folder for easier navigation.
 2. Open the file **key_example.js**. This is an example key file. You will need to paste your keys in the file.
