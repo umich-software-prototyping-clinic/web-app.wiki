@@ -14,8 +14,12 @@ Select your desired application:
 Navigate to the Analytics tab, and then play around with the metrics provided for your application:  
 ![Active Users](http://i.imgur.com/soNC1TN.png)  
 
+Navigate to the explorer sub-tab and then you can add 'Queries' or different bits of data to display.  
 
 ![Request Tracking](http://i.imgur.com/WX8m4HW.png)  
+
+Here is a view of many of the possible analytics provided by Parse:  
+
 
 ![Multiple Analytics](http://i.imgur.com/DtKWMFi.png)
 
