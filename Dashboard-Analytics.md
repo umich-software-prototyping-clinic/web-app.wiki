@@ -9,4 +9,4 @@ First let's **open the app**. Right click on **index.html** and open it with you
 
 When you open **index.html** in your browser, go to the "Print Text" tab and you'll see that it is empty. 
 
-![](http://imgur.com/DtKWMFi)
+![](http://i.imgur.com/DtKWMFi.png)
