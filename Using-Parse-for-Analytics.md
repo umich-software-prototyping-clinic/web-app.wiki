@@ -17,6 +17,8 @@ Navigate to the Analytics tab, and then play around with the metrics provided fo
 
 ![Request Tracking](http://i.imgur.com/WX8m4HW.png)  
 
+![Multiple Analytics](http://i.imgur.com/DtKWMFi.png)
+
 
 ###Customized Analytics  
 Custom analytics that are relevant to your specific application requirements can be implemented in a platform specific way. This guide will feature implementing analytics for a web application, for other platforms please reference the parse API guides:  
