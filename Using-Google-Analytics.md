@@ -1,6 +1,6 @@
 # Website analytics using Google Analytics
 
-To track analytics, you first need to host your website. A free way to do this is through Github.
+To use Google Analytics, you first need to host your website. A free way to do this is through Github.
 
 ## Host a site on Github.io
 Create a Github account download the Github desktop app if you haven't already. Follow these instructions to host your own site! 
