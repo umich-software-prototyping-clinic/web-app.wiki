@@ -17,7 +17,9 @@ NOTE: If you have certain adblockers or filters enabled, analytics  of your site
 
 Google provides many tutorials and documentation for the Analytics service on the site itself.
 The Real Time tab on the left sidebar provides real time data on your users. This the tab you should use for testing your analytics!
-The Audience tab describes your demographic
+
+The Audience tab describes the user demographics.
+
 The Behavior tab describes how users behave on your site. Custom events such as button presses can be sent via your app as described in [this](https://developers.google.com/analytics/devguides/collection/analyticsjs/events#overview) page.
 
 
