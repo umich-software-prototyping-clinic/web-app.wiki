@@ -1,4 +1,4 @@
-# This is a Glossary of Terms that we use throughout all tutorials
+# This is a Glossary of Terms that used throughout all tutorials
 **Activity**  
 An activity in an Android app is the definition of what will happen on a specific screen for an Android application. It is where you implement all of the functionalities for your app.
 
@@ -6,7 +6,7 @@ An activity in an Android app is the definition of what will happen on a specifi
 A JavaScript library, specifically a model-view-controller framework. AngularJS implements many of the basic functions that a page would need so that developers can focus on their own page instead of the specifics, such as checking whether the user entered text or how to call an external API for data.
 
 **API**  
-Application Programming Interface. APIs are a set of functions that an application can call on to do some work for them. We use Parse's API to get data from the Parse database. Parse stores the data, and the API allows the app to access that data.
+Application Programming Interface. APIs are a set of functions that an application can call on to do some work for them. The example app uses Parse's API to get data from the Parse database. Parse stores the data, and the API allows the app to access that data.
 
 **Back End**  
 Also called the server, the backend is the program that the app owner runs to serve data to the user. For example, this app uses Parse as a backend to store user data and track engagement.
@@ -31,7 +31,7 @@ An IDE is a place where you can write your code, turn it from human readable wor
 
 _Compile_: Compiling takes all of your code (as well as any external libraries you use), links it all together and turns it into byte code, which can be read and run by the computer.  
 
-We will be using the Android Studio as our development IDE for building an android app.  
+The tutorial uses Android Studio as the development IDE for building an android app.  
 
 **JavaScript**   
 A programming language that runs in a web browser. JavaScript makes pages interactive, so that the page can load more data, or elements can move around.
