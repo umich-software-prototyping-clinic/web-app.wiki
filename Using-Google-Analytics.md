@@ -2,7 +2,7 @@
 
 To use Google Analytics, you first need to host your website. A free way to do this is through Github.
 
-## Host a site on Github Pages
+## 1. Host a site on Github Pages
 Create a Github account download the Github desktop app if you haven't already. Follow these instructions to host your own site! 
 https://pages.github.com/
 
@@ -10,7 +10,7 @@ You can move our example app code into your repository and sync. Your website UR
 
 Check that your website is working!
 
-## Setting up Google Analytics
+## 2. Set up Google Analytics
 Google Analytics is a powerful tool for tracking information about your website's users and traffic. To get started, go to https://www.google.com/analytics/, click sign in and choose "Google Analytics". Sign up for Analytics with your Gmail account, get your tracking ID, and paste the analytics code in to your website's html file. Now, traffic on your website should be sent and be visible in your Google Analytics Dashboard.  
 
 NOTE: If you have certain adblockers or filters enabled, analytics  of your site may not be sent to Google!  
@@ -21,7 +21,7 @@ Check that your analytics code is working by going to the Real Time tab in the A
 
 You now have Analytics for your site!
 
-## Features of Google Analytics 
+## 3. Learn the Features of Google Analytics 
 
 Google provides many tutorials and documentation on the analytics dashboard itself.
 
