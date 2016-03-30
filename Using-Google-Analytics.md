@@ -10,7 +10,7 @@ You can move our example app code into your repository and sync. Your website UR
 
 Check that your website is working!
 
-## Using Google Analytics
+## Setting up Google Analytics
 Google Analytics is a powerful tool for tracking information about your website's users and traffic. To get started, go to https://www.google.com/analytics/, click sign in and choose "Google Analytics". Sign up for Analytics with your Gmail account, get your tracking ID, and paste the analytics code in to your website's html file. Now, traffic on your website should be sent and be visible in your Google Analytics Dashboard.  
 
 NOTE: If you have certain adblockers or filters enabled, analytics  of your site may not be sent to Google!  
@@ -19,7 +19,11 @@ NOTE: If you have certain adblockers or filters enabled, analytics  of your site
 
 Check that your analytics code is working by going to the Real Time tab in the Analytics dashboard. It should have at least one active user if you are active on your website.
 
-Google provides many tutorials and documentation for the Analytics service on the site itself.
+You now have Analytics for your site!
+
+## Features of Google Analytics 
+
+Google provides many tutorials and documentation on the analytics dashboard itself.
 
 The Real Time tab on the left sidebar provides real time data on your users. This is the tab you should use for testing your analytics! 
 
