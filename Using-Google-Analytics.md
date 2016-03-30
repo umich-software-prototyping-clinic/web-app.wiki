@@ -8,15 +8,20 @@ https://pages.github.com/
 
 You can move our example app code into your repository and sync. Your website URL should be username.github.io
 
+Check that your website is working!
+
 ## Using Google Analytics
-Google Analytics is a powerful tool for tracking information about your website's users and traffic. To get started, go to https://www.google.com/analytics/, click sign in and choose "Google Analytics". Sign up for Analytics with your Gmail account. To start sending analytics to Google, paste the code in to your website's head in the html.
+Google Analytics is a powerful tool for tracking information about your website's users and traffic. To get started, go to https://www.google.com/analytics/, click sign in and choose "Google Analytics". Sign up for Analytics with your Gmail account, get your tracking ID, and paste the analytics code in to your website's html file. Now, traffic on your website should be sent and be visible in your Google Analytics Dashboard.  
 
 NOTE: If you have certain adblockers or filters enabled, analytics  of your site may not be sent to Google!  
 
 ![ga](http://i.imgur.com/esRylUS.png)
 
+Check that your analytics code is working by going to the Real Time tab in the Analytics dashboard. It should have at least one active user if you are active on your website.
+
 Google provides many tutorials and documentation for the Analytics service on the site itself.
-The Real Time tab on the left sidebar provides real time data on your users. This the tab you should use for testing your analytics!
+
+The Real Time tab on the left sidebar provides real time data on your users. This is the tab you should use for testing your analytics! 
 
 The Audience tab describes the user demographics.
 
