@@ -11,7 +11,7 @@ You can move our example app code into your repository and sync. Your website UR
 ## Using Google Analytics
 Google Analytics is a powerful tool for tracking information about your website's users and traffic. To get started, go to https://www.google.com/analytics/, click sign in and choose "Google Analytics". Sign up for Analytics with your Gmail account. To start sending analytics to Google, paste the code in to your website's head in the html.
 
-NOTE: If you have certain adblockers or filters enabled, analytics  of your sitemay not be sent to Google!  
+NOTE: If you have certain adblockers or filters enabled, analytics  of your site may not be sent to Google!  
 
 ![ga](http://i.imgur.com/esRylUS.png)
 
