@@ -25,15 +25,15 @@ You now have Analytics for your site!
 
 Google provides many tutorials and documentation on the analytics dashboard itself.
 
-The Real Time tab on the left sidebar provides real time data on your users. This is the tab you should use for testing your analytics! 
+**The Real Time tab on the left sidebar provides real time data on your users. This is the tab you should use for testing your analytics!**
 
 ![rt](http://i.imgur.com/ID3Vque.png)
 
-The Audience tab describes the user demographics.
+**The Audience tab describes the user demographics.**
 
 ![a](http://i.imgur.com/I7SYN9E.png)
 
-The Behavior tab describes how users behave on your site. Custom events such as button presses can be sent via your app as described in [this](https://developers.google.com/analytics/devguides/collection/analyticsjs/events#overview) page.
+**The Behavior tab describes how users behave on your site. Custom events such as button presses can be sent via your app as described in [this](https://developers.google.com/analytics/devguides/collection/analyticsjs/events#overview) page.**
 
 ![b](http://i.imgur.com/mAwTZQW.png)
 
