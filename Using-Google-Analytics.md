@@ -30,9 +30,11 @@ Google provides many tutorials and documentation on the analytics dashboard itse
 ![rt](http://i.imgur.com/ID3Vque.png)  
 
 
+
 **-The Audience tab describes the user demographics.**
 
 ![a](http://i.imgur.com/I7SYN9E.png)  
+
 
 
 **-The Behavior tab describes how users behave on your site. Custom events such as button presses can be sent via your app as described in [this](https://developers.google.com/analytics/devguides/collection/analyticsjs/events#overview) page.**
