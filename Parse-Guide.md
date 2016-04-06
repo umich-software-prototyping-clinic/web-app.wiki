@@ -1,7 +1,12 @@
-# Use our Parse account
+# Host a Parse API with [back4app](https://www.back4app.com/)
 
-1. Go to <a href="http://parse.com/" target="_blank">parse.com</a>. **Right now there is currently no way to create accounts so you should use these login credentials. username: pvsingh94@gmail.com, pw: eecs498w16**
-2. Create a new app and enter an app name. You can change the app name later if you need to.
+
+
+1. Sign up for an account on back4app
+2. In the apps tab, press Build new Parse app and enter an app name. You can change the app name later if you need to.
+![newapp](http://i.imgur.com/f8fqjwr.png)
+3. Go back to the apps tab and click on your app to view it. Click on Parse Dashboard.
+![newapp](http://i.imgur.com/aPVR1dq.png)
 3. Add a user: 
 
  **In the Core tab, add a User class.**
