@@ -2,10 +2,10 @@
 
 
 
-1. Sign up for an account on back4app
-2. In the apps tab, press Build new Parse app and enter an app name. You can change the app name later if you need to.
+1. **Sign up** for an account on back4app
+2. In the apps tab, press **Build new Parse app** and enter an app name. You can change the app name later if you need to.
 ![newapp](http://i.imgur.com/f8fqjwr.png)
-3. Go back to the apps tab and click on your app to view it. Click on Parse Dashboard.
+3. Go back to the apps tab and click on your app to view it. Click on **Parse Dashboard**.
 ![newapp](http://i.imgur.com/aPVR1dq.png)
 3. Add a user: 
 
