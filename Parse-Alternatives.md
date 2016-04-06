@@ -7,7 +7,7 @@ The ideal situation would be for the clinic to host a full version of parse usin
 ##Progress Thus Far
 The [parse-server-example](https://github.com/ParsePlatform/parse-server-example) is easy to start, and requires no command line. However, the automated deployment does not use secure keys, a feature which requires minimal coding. The readme provides instructions for this.
 
-The [dashboard](https://github.com/ParsePlatform/parse-dashboard) can run locally with configurations for an existing parse project or server. Deployment setup requires https, which is not well documented.
+The [dashboard](https://github.com/ParsePlatform/parse-dashboard) can run locally with configurations for an existing parse project or server. Deployment setup requires https, which is not well documented. With some effort, we have an example [dashboard running](http://ec2-52-38-103-81.us-west-2.compute.amazonaws.com/)
 
 The two projects are not combined. Combining them requires listing them both as npm dependencies, and modifying the main script (start tag in package.json), so that it starts both programs together. This lets both run on one server on different ports. The main script could also be modified to [generate](https://github.com/klughammer/node-randomstring) and use random strings. 
 
