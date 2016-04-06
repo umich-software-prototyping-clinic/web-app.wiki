@@ -82,7 +82,7 @@ You can change the name of the page by changing the title tag in the <head> sect
 <title>Example Web App</title>
 ```
 # Try it yourself!
-Try exploring the <a href="http://getbootstrap.com/css/" target="_blank">Bootstrap component library</a> and see what else you can add. This component library contains many other elements that you can easily tie together to create your web app. We've included some example exercises below with answers in the file advanced.txt that comes with the app.
+Try exploring the <a href="http://getbootstrap.com/css/" target="_blank">Bootstrap component library</a> and see what else you can add. This component library contains many other elements that you can easily tie together to create your web app. We've included some example exercises below with answers in the file [**advanced.txt**](https://github.com/umich-software-prototyping-clinic/web-app/blob/master/advanced.txt) that comes with the app.
 
 ###Change the button color
 For this you'll need to search through the bootstrap libraries for [button styles](http://getbootstrap.com/css/#buttons-options). You can also change the size and other properties. 
