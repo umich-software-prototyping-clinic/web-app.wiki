@@ -11,7 +11,11 @@ You can move our example app code into your repository and sync. Your website UR
 Check that your website is working!
 
 ## 2. Set up Google Analytics
-Google Analytics is a powerful tool for tracking information about your website's users and traffic. To get started, go to https://www.google.com/analytics/, click sign in and choose "Google Analytics". Sign up for Analytics with your Gmail account. Next, get your tracking ID, and paste the analytics code in to your website's html file.  
+Google Analytics is a powerful tool for tracking information about your website's users and traffic. 
+
+To get started, go to https://www.google.com/analytics/, click sign in and choose "Google Analytics". Sign up for Analytics with your Gmail account. 
+
+Next, get your tracking ID, and paste the analytics code in to your website's html file.  
 
 Now, traffic information on your website should be sent to your Google Analytics Dashboard.  
 
