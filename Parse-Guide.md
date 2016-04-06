@@ -19,8 +19,7 @@
 ![](http://i.imgur.com/wWtkZlj.png)
 
 
-4. Get your keys
-**Go back to your back4apps dashboard. Then go to the core settings page.**
+5. **Get your keys. Go back to your back4apps dashboard. Then go to the core settings page.**
 ![](http://i.imgur.com/YBVoL9d.png)
 **Copy down the Application ID, JavaScript Key, and REST API keys. Don't publish these because they identify your program to Parse.**
 You can simply paste the keys into a word document or some other temporary place. The copy button may not work, but selecting the text, right-clicking and selecting copy should work if this is an issue.
