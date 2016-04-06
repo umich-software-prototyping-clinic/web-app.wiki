@@ -17,6 +17,8 @@ To get started, go to https://www.google.com/analytics/, click sign in and choos
 
 Next, get your tracking ID, and paste the analytics code in to your website's html file.  
 
+![tracking](http://i.imgur.com/ipQ6G5f.png)
+
 Now, traffic information on your website should be sent to your Google Analytics Dashboard.  
 
 NOTE: If you have certain adblockers or filters enabled, analytics  of your site may not be sent to Google!  
