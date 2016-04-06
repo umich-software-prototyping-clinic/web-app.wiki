@@ -7,7 +7,7 @@
 ![newapp](http://i.imgur.com/f8fqjwr.png)
 3. Go back to the apps tab and click on your app to view it. Click on **Parse Dashboard**. You can now use the Parse Dashboard normally!
 ![newapp](http://i.imgur.com/aPVR1dq.png)
-3. Add a user: 
+3. **Add a user:** 
 
  **In the Core tab, add a User class.**
 ![](http://i.imgur.com/EHDdEaR.png)
