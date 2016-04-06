@@ -15,7 +15,7 @@ Google Analytics is a powerful tool for tracking information about your website'
 
 To get started, go to https://www.google.com/analytics/, click sign in and choose "Google Analytics". Sign up for Analytics with your Gmail account. 
 
-Next, get your tracking ID, and paste the analytics code in to your website's html file.  
+Next, get your tracking ID, and paste the tracking code in to your website's html file.  
 
 ![tracking](http://i.imgur.com/ipQ6G5f.png)
 
