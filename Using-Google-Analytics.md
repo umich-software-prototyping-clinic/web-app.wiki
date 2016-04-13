@@ -56,4 +56,4 @@ The guide is on [this page](https://support.google.com/analytics/answer/3123666)
 
 You can switch to the userid view with this menu, accessed by clicking on your account name.
 
-[](http://imgur.com/hsTnYMs)
+![](http://imgur.com/hsTnYMs)
