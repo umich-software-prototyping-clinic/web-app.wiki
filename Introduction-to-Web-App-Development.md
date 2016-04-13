@@ -18,6 +18,7 @@ The template web app uses **Bootstrap** and **AngularJS.** **Bootstrap** is a CS
 
 ##Resources
 If you need to refer back to these terms later, please look at the [glossary](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Glossary)
+
 If you want to watch someone else follow the tutorial, there are links [here](https://github.com/umich-software-prototyping-clinic/web-app/wiki/User-test)
 ## Getting started with this app
 Now, go on to step 2 on the [setup guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Home/)
