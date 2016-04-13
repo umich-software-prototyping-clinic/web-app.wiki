@@ -53,3 +53,7 @@ Google provides many tutorials and documentation on the analytics dashboard itse
 Google analytics can track a user by a unique user id. Parse provides unique ids to each user account, so use that as the analytics id. This allows you to track individual actions by a user, so use it with caution. Google requires that you inform users and allow them to opt out in order to use this feature, so take that into consideration when adding it to you site.
 
 The guide is on [this page](https://support.google.com/analytics/answer/3123666). You can get the parse user id with `Parse.User.current().id`
+
+You can switch to the userid view with this menu, accessed by clicking on your account name.
+
+[](http://imgur.com/hsTnYMs)
