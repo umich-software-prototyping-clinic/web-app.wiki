@@ -2,8 +2,11 @@ This page will teach you how to add a button that prints "Hello World" when clic
 
 Before adding this button, please familiarize yourself with the concepts in the [Introduction](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Introduction-to-Web-App-Development).
 
-First let's **open the app**. Right click on **index.html** and open it with your browser (We used Google Chrome).
+##open the app
 
+First let's open the app. From finder or the file explorer, right click on **index.html**, select open, and select your browser (We used Google Chrome). This should open a new tab/window with the page as if you had retrieved it by visiting a website.
+
+As you make changes, you need to hit the **refresh button** in order to load them and see them on the page.
 
 When you open **index.html** in your browser, go to the "Print Text" tab and you'll see that it is empty. 
 
@@ -43,7 +46,7 @@ Then to add the button and the text, replace the line that says 'code goes here'
 ```
 The double curly brackets {{}} signify that printedText is an expression. Adding ng-click="print()" means that when the button is clicked, it will call the print function which is in the script file.
 
-You have your button added now, so try saving index.html and opening it in a browser. Go to the "Print Text" tab. It should look like this:
+You have your button added now, so try saving index.html and refreshing or opening it in a browser. Go to the "Print Text" tab. It should look like this:
 
 ![](http://i.imgur.com/E7Cwzxm.png?1)
 
