@@ -4,7 +4,7 @@ Before adding this button, please familiarize yourself with the concepts in the 
 
 ##Open the app
 
-First let's open the app. From finder or the file explorer, right click on **index.html**, select open, and select your browser (We used Google Chrome). This should open a new tab/window with the page as if you had retrieved it by visiting a website.
+First let's open the web app. From finder or the file explorer, right click on **index.html**, select open, and select your browser (We used Google Chrome). This should open a new tab/window with the page as if you had retrieved it by visiting a website.
 
 As you make changes, you need to hit the **refresh button** in order to load them and see them on the page.
 
