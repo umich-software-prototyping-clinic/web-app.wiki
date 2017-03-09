@@ -4,8 +4,8 @@
 * [Sublime Text 2](http://www.sublimetext.com/2) - You will use SublimeText to edit the code.
 * _Recommended_ [Chrome Browser](https://www.google.com/chrome/) - You will need a web browser. We recommend chrome because we have developed the template app with chrome, but any other browser should work.
 
-## Sign up for parse
-* [Parse](http://parse.com/) - Parse is a free (for small projects) database setup and maintained for you.
+## Sign up for a hosted version of Parse at Back4app.com
+* [Parse at back4app](http://back4app.com/) - Back4app hosts a free version of Parse (free for projects with minimum throughput/use) database setup and maintained for you.
 
 ## Preinstalled
 Bootstrap and AngularJS have already been installed in the project page, but we provide these links for your reference.
