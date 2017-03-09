@@ -8,9 +8,9 @@ Start by following these steps:
 2. **Install all of the tools from [the tools list](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Tools)**
 3. **Download this project to your computer.**
 Follow the [Download instructions](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Download-instructions) to copy the project files.
-4. **Add the parse keys to the app**
-Follow the [parse keys guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Parse-Guide) to configure the app to work with your parse account.
-5. **Learn how to add a button in our app**
+4. ** Create a Parse App on Back4app and add the Parse keys to the web-app**
+Follow the [parse keys guide](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Parse-Guide) to create and configure a Parse app to in your back4app.com account to work with your web-app
+5. **Learn how to add a button in our web-app**
 Follow our [guide to adding a button](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Adding-a-button). You can view changes by reloading the page.
 6. **[Learn web development](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Tutorials)**
 For now, focus on HTML, Bootstrap and Angular.
