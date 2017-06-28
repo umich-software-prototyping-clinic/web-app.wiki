@@ -1,7 +1,7 @@
 ## This is a list of tools that will get you started with local development.
 ### You can install all of the tools by clicking the links and following the instructions on the page
 ## Software to install
-* [Sublime Text 2](http://www.sublimetext.com/2) - You will use SublimeText to edit the code. It is free, but will ask you to pay, you can cancel and continue working. If you enjoy using Sublime we encourage you to buy a licence.
+* [Sublime Text 2](http://www.sublimetext.com/2) - You will use SublimeText to edit the code. It is free, but will ask you to pay, you can cancel and continue working. If you enjoy using Sublime, we encourage you to buy a licence.
 * _Recommended_ [Chrome Browser](https://www.google.com/chrome/) - You will need a web browser. We recommend chrome because we have developed the template app with chrome, but any other browser should work.
 
 ## Sign up for a hosted version of Parse at Back4app.com
