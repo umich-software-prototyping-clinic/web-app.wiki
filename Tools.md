@@ -5,6 +5,7 @@
 * _Recommended_ [Chrome Browser](https://www.google.com/chrome/) - You will need a web browser. We recommend chrome because we have developed the template app with chrome, but any other browser should work.
 
 ## Sign up for a hosted version of Parse at Back4app.com
+* Parse will be the backend of your application where you store data and integrate with other services such as social media and push notifications.
 * [Parse at back4app](http://back4app.com/) - Back4app hosts a free version of Parse (free for projects with minimum throughput/use) database setup and maintained for you. Parse is a "backend as a service", written in Node.js and sits on MongoDB. It offers social network integrations, push notifications, e-mail notifications, cloud storage, usage and reporting. Facebook recently open sourced Parse, so when you application needs move beyond the hosted version at back4app.com, you can create your own instance with access to the code to enhance the code for your own needs. Read more on Parse [here.](https://blog.back4app.com/2016/09/12/parse-server/)
 
 ## Preinstalled
